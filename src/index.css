@@ -1,0 +1,15 @@
+:root{
+  --bg:#f8fafc;
+  --card:#ffffff;
+  --muted:#6b7280;
+}
+body{font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial; background:var(--bg); margin:0; padding:24px}
+.app{max-width:760px;margin:0 auto}
+.parent{display:grid;gap:12px}
+.child{background:var(--card);padding:12px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.08)}
+.child h2{margin:0 0 8px 0}
+.content{color:var(--muted);margin:0 0 12px 0}
+.controls{display:flex;gap:8px}
+.controls input{flex:1;padding:8px;border:1px solid #e5e7eb;border-radius:6px}
+.controls button{padding:8px 12px;border-radius:6px;border:0;background:#2563eb;color:white;cursor:pointer}
+.child-image{display:block;width:100%;max-width:480px;height:auto;border-radius:6px;margin-bottom:8px}
